@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NovaLabsClan — Site web
 
 Site officiel de **NovaLabsClan** (collectif tech : développement, cybersécurité, réseaux).
@@ -36,3 +37,7 @@ Puis ouvrir http://localhost:3000
 
 - Node.js + Express
 - HTML / CSS / JS (sans framework)
+=======
+# novalabsclan-site
+Site web officiel de NovaLabsClan — Code • Build • Innovate • Together
+>>>>>>> 1ea334a98c9c32ad71b1cec610037416b48222bb
