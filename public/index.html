@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaLabsClan — Collectif tech: développement, cybersécurité, réseaux. Code • Build • Innovate • Together.">
+  <meta property="og:title" content="NovaLabsClan">
+  <meta property="og:description" content="Collectif tech passionné : développement, cybersécurité, réseaux. Code • Build • Innovate • Together.">
+  <meta property="og:image" content="/logo.webp">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a1931">
+  <link rel="icon" type="image/webp" href="/logo.webp">
+  <link rel="stylesheet" href="/styles.css">
+  <title>NovaLabsClan — Code • Build • Innovate • Together</title>
+</head>
+<body>
+<a class="skip-link" href="#home">Aller au contenu</a>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="/logo.webp" alt="Logo NovaLabsClan" width="42" height="42">
+    <span>Nova<span class="accent">Labs</span>Clan</span>
+  </div>
+  <nav aria-label="Navigation principale">
+    <ul id="nav-links">
+      <li><a href="#home" data-i18n="nav_home">Accueil</a></li>
+      <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+      <li><a href="#domains" data-i18n="nav_domains">Domaines</a></li>
+      <li><a href="#projects" data-i18n="nav_projects">Projets</a></li>
+      <li><a href="#team" data-i18n="nav_team">Équipe</a></li>
+      <li><a href="#join" data-i18n="nav_join">Rejoindre</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <button id="lang-btn" class="btn-outline" type="button" aria-label="Changer de langue">🇬🇧 EN</button>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <img class="hero-logo" src="/logo.webp" alt="Logo NovaLabsClan" width="120" height="120">
+    <h1>Nova<span class="accent">Labs</span>Clan</h1>
+    <p class="tagline" id="typing"></p>
+    <p class="subtitle" data-i18n="hero_subtitle">Together for a greater tech future</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn-primary" data-i18n="hero_btn_projects">Voir nos projets</a>
+      <a href="#join" class="btn-secondary" data-i18n="hero_btn_join">Rejoindre le Clan</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 data-i18n="about_title">Qui sommes-nous ?</h2>
+  <p class="section-intro" data-i18n="about_desc">NovaLabsClan est un collectif de passionnés de technologie réunis autour d'une vision : construire, apprendre et innover ensemble.</p>
+  <div class="cards values-grid">
+    <div class="card" data-reveal><h3 data-i18n="val1_title">Innovation</h3><p data-i18n="val1_desc">Explorer de nouvelles technologies et repousser les limites.</p></div>
+    <div class="card" data-reveal><h3 data-i18n="val2_title">Qualité</h3><p data-i18n="val2_desc">Un code propre, documenté et maintenable.</p></div>
+    <div class="card" data-reveal><h3 data-i18n="val3_title">Entraide</h3><p data-i18n="val3_desc">Partager les connaissances et progresser ensemble.</p></div>
+    <div class="card" data-reveal><h3 data-i18n="val4_title">Ouverture</h3><p data-i18n="val4_desc">Favoriser l'open-source et la contribution communautaire.</p></div>
+  </div>
+</section>
+
+<section id="domains" class="section dark">
+  <h2 data-i18n="domains_title">Nos domaines</h2>
+  <div class="cards domains-grid">
+    <div class="card"><h3 data-i18n="dom1_title">Développement</h3><p data-i18n="dom1_desc">Applications web, mobiles, outils et bibliothèques.</p></div>
+    <div class="card"><h3 data-i18n="dom2_title">Cybersécurité</h3><p data-i18n="dom2_desc">Sécurité offensive, défensive et tests d'intrusion.</p></div>
+    <div class="card"><h3 data-i18n="dom3_title">Réseaux & Systèmes</h3><p data-i18n="dom3_desc">Architectures réseau, systèmes et administration.</p></div>
+    <div class="card"><h3 data-i18n="dom4_title">Esprit d'équipe</h3><p data-i18n="dom4_desc">Collaboration, hackathons, workshops et mentorat.</p></div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2 data-i18n="projects_title">Nos projets</h2>
+  <div class="cards projects-grid">
+    <div class="card" data-reveal>
+      <h3>NovaLabsClan</h3>
+      <p data-i18n="proj1_desc">Plateforme et communauté open-source pour développeurs et étudiants.</p>
+      <div class="tags">
+        <span class="tag">Web</span>
+        <span class="tag">Community</span>
+        <span class="tag">Open-source</span>
+      </div>
+      <span class="badge" data-i18n="badge_active">Active</span>
+    </div>
+    <div class="card" data-reveal>
+      <h3>Cybersecurity Lab</h3>
+      <p data-i18n="proj2_desc">Labs pratiques en sécurité réseau, Linux et pentesting.</p>
+      <div class="tags">
+        <span class="tag">Linux</span>
+        <span class="tag">Pentest</span>
+        <span class="tag">Security</span>
+      </div>
+      <span class="badge" data-i18n="badge_progress">En cours</span>
+    </div>
+    <div class="card" data-reveal>
+      <h3>Networks & Systems</h3>
+      <p data-i18n="proj3_desc">Infrastructure, administration système et projets réseau.</p>
+      <div class="tags">
+        <span class="tag">Network</span>
+        <span class="tag">SysAdmin</span>
+        <span class="tag">Infra</span>
+      </div>
+      <span class="badge" data-i18n="badge_progress2">En cours</span>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="section dark">
+  <h2 data-i18n="team_title">Notre équipe</h2>
+  <p class="section-intro" data-i18n="team_desc">Les personnes qui font vivre NovaLabsClan. (Modifie les noms, rôles et bios dans ce fichier.)</p>
+  <div class="cards team-grid">
+    <article class="card team-card" data-reveal>
+      <div class="team-avatar" aria-hidden="true">
+        <span>N</span>
+      </div>
+      <h3 class="team-name">Nom du membre</h3>
+      <p class="team-role" data-i18n="team_role_placeholder">Rôle / Poste</p>
+      <p class="team-bio">Courte bio : spécialité, passion, ce que tu apportes au clan.</p>
+      <div class="tags team-tags">
+        <span class="tag">Compétence 1</span>
+        <span class="tag">Compétence 2</span>
+      </div>
+      <div class="team-links">
+        <!-- Ajoute les liens du membre ici (GitHub, LinkedIn, X, portfolio...) -->
+        <span class="team-links-placeholder" data-i18n="team_links_soon">Liens à ajouter</span>
+      </div>
+    </article>
+
+    <article class="card team-card" data-reveal>
+      <div class="team-avatar" aria-hidden="true">
+        <span>N</span>
+      </div>
+      <h3 class="team-name">Nom du membre</h3>
+      <p class="team-role" data-i18n="team_role_placeholder2">Rôle / Poste</p>
+      <p class="team-bio">Courte bio : spécialité, passion, ce que tu apportes au clan.</p>
+      <div class="tags team-tags">
+        <span class="tag">Compétence 1</span>
+        <span class="tag">Compétence 2</span>
+      </div>
+      <div class="team-links">
+        <!-- Ajoute les liens du membre ici (GitHub, LinkedIn, X, portfolio...) -->
+        <span class="team-links-placeholder" data-i18n="team_links_soon2">Liens à ajouter</span>
+      </div>
+    </article>
+
+    <article class="card team-card" data-reveal>
+      <div class="team-avatar" aria-hidden="true">
+        <span>N</span>
+      </div>
+      <h3 class="team-name">Nom du membre</h3>
+      <p class="team-role" data-i18n="team_role_placeholder3">Rôle / Poste</p>
+      <p class="team-bio">Courte bio : spécialité, passion, ce que tu apportes au clan.</p>
+      <div class="tags team-tags">
+        <span class="tag">Compétence 1</span>
+        <span class="tag">Compétence 2</span>
+      </div>
+      <div class="team-links">
+        <!-- Ajoute les liens du membre ici (GitHub, LinkedIn, X, portfolio...) -->
+        <span class="team-links-placeholder" data-i18n="team_links_soon3">Liens à ajouter</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="join" class="section">
+  <h2 data-i18n="join_title">Rejoindre le Clan</h2>
+  <p class="section-intro" data-i18n="join_desc">Tu es développeur, étudiant, passionné de cybersécurité ou de réseaux ? Il y a une place pour toi chez NovaLabsClan.</p>
+  <form class="contact-form" id="contact-form" novalidate>
+    <input type="text" id="name" name="name" placeholder="Ton nom / Your name" autocomplete="name" required>
+    <input type="email" id="email" name="email" placeholder="Ton email / Your email" autocomplete="email" required>
+    <textarea id="message" name="message" rows="4" placeholder="Ton message / Your message" required></textarea>
+    <!-- Honeypot anti-spam (ne pas remplir) -->
+    <label class="hp-field" for="website" aria-hidden="true">Website
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </label>
+    <button type="submit" id="submit-btn" data-i18n="form_btn">Envoyer</button>
+  </form>
+  <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+  <p class="contact-note" data-i18n="contact_note">Tu peux aussi nous contacter via nos réseaux (liens à venir).</p>
+</section>
+
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Retour en haut" title="Retour en haut">↑</button>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 <strong>NovaLabsClan</strong> — <span data-i18n="footer_text">Fait par l'équipe NovaLabsClan.</span></p>
+    <div class="social-links" aria-label="Réseaux sociaux">
+      <!-- Liens à ajouter : GitHub, WhatsApp, Discord, etc. -->
+      <span class="social-placeholder" data-i18n="socials_soon">Liens sociaux à venir</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
